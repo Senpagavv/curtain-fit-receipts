@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="338" viewBox="0 0 1040 338" role="img" aria-labelledby="title desc">
+<title id="title">Two rolls with the same length need different cuts</title>
+<desc id="desc">Oriole at phase zero finishes 20 mm before the end. Heron at phase forty needs 260 mm more than the available roll. Bars begin at the earliest aligned position. Scale is one unit per ten millimetres.</desc>
+<rect width="1040" height="338" rx="14" fill="#f5f5ed"/>
+<g font-family="Arial, sans-serif" fill="#152f3c">
+<text x="32" y="42" font-size="25" font-weight="700">The same 6,900 mm roll, two different decisions</text>
+<text x="32" y="70" font-size="16">Gaps show the fabric skipped to align each panel with the repeating motif.</text>
+<g font-size="18" font-weight="bold"><text x="32" y="133">Oriole</text><text x="32" y="231">Heron</text></g>
+<g font-size="15"><text x="32" y="156">Phase 0 mm</text><text x="32" y="254">Phase 40 mm</text></g>
+<g fill="#dce1d9"><rect x="160" y="113" width="690" height="54"/><rect x="160" y="211" width="690" height="54"/></g>
+<g fill="#11635e"><rect x="160" y="113" width="208" height="54"/><rect x="668" y="211" width="208" height="54"/></g>
+<g fill="#32598a"><rect x="384" y="113" width="208" height="54"/><rect x="188" y="211" width="208" height="54"/></g>
+<g fill="#654277"><rect x="608" y="113" width="240" height="54"/><rect x="412" y="211" width="240" height="54"/></g>
+<rect x="850" y="211" width="26" height="54" fill="#b73a25"/>
+<g fill="#fff" text-anchor="middle" font-size="17" font-weight="bold">
+<text x="264" y="146">A · 2,080</text><text x="488" y="146">B · 2,080</text><text x="728" y="146">C · 2,400</text>
+<text x="292" y="244">B · 2,080</text><text x="532" y="244">C · 2,400</text><text x="772" y="244">A · 2,080</text></g>
+<path d="M850 94V282" stroke="#122f3e" stroke-width="2" stroke-dasharray="6 4"/>
+<g font-size="15"><text x="160" y="190">Starts at 0, 2,240 and 4,480 mm</text><text x="160" y="288">Starts at 280, 2,520 and 5,080 mm</text>
+<text x="850" y="312" text-anchor="middle">Roll end</text></g>
+<g font-size="17" font-weight="bold"><text x="894" y="137" fill="#11635e">20 mm left</text><text x="894" y="235" fill="#a43120">260 mm short</text></g>
+</g></svg>

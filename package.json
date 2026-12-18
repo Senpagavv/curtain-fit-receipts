@@ -1,0 +1,12 @@
+{
+  "name": "curtain-fit-receipts",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node check.mjs"
+  },
+  "dependencies": {
+    "@knolo/cli": "6.2.11"
+  }
+}
